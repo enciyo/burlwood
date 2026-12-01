@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burlwood Mahjong Solitaire: calm, offline, 1,000 levels</title>
+<meta name="description" content="A calm wooden mahjong solitaire with 1,000 levels. No ads, no accounts, fully offline.">
+<link rel="canonical" href="https://enciyo.github.io/burlwood/mahjong/">
+<link rel="alternate" hreflang="en" href="https://enciyo.github.io/burlwood/mahjong/">
+<link rel="alternate" hreflang="tr" href="https://enciyo.github.io/burlwood/mahjong/tr/">
+<link rel="alternate" hreflang="x-default" href="https://enciyo.github.io/burlwood/mahjong/">
+<meta name="theme-color" content="#2b4f47">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Burlwood Mahjong">
+<meta property="og:title" content="Burlwood Mahjong Solitaire">
+<meta property="og:description" content="A calm wooden mahjong solitaire with 1,000 levels. No ads, no accounts, fully offline.">
+<meta property="og:url" content="https://enciyo.github.io/burlwood/mahjong/">
+<meta property="og:image" content="https://enciyo.github.io/burlwood/mahjong/img/feature.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Burlwood Mahjong">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Burlwood Mahjong Solitaire">
+<meta name="twitter:description" content="A calm wooden mahjong solitaire with 1,000 levels. No ads, no accounts, fully offline.">
+<meta name="twitter:image" content="https://enciyo.github.io/burlwood/mahjong/img/feature.png">
+<link rel="icon" type="image/png" href="./img/icon-192.png">
+<link rel="apple-touch-icon" href="./img/icon-192.png">
+<link rel="preload" href="./fonts/fredoka-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Burlwood Mahjong Solitaire","operatingSystem":"Android, Web","applicationCategory":"GameApplication","genre":"Puzzle","inLanguage":"en","description":"A calm wooden mahjong solitaire with 1,000 levels. No ads, no accounts, fully offline.","url":"https://enciyo.github.io/burlwood/mahjong/","image":"https://enciyo.github.io/burlwood/mahjong/img/feature.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<style>
+@font-face{font-family:Fredoka;font-style:normal;font-weight:400;font-display:swap;src:url(./fonts/fredoka-latin-ext-400.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:400;font-display:swap;src:url(./fonts/fredoka-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:400;font-display:swap;src:url(./fonts/fredoka-tr-400.woff2) format("woff2");unicode-range:U+011E-011F,U+0130,U+015E-015F}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:500;font-display:swap;src:url(./fonts/fredoka-latin-ext-500.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:500;font-display:swap;src:url(./fonts/fredoka-latin-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:500;font-display:swap;src:url(./fonts/fredoka-tr-500.woff2) format("woff2");unicode-range:U+011E-011F,U+0130,U+015E-015F}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:600;font-display:swap;src:url(./fonts/fredoka-latin-ext-600.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:600;font-display:swap;src:url(./fonts/fredoka-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:600;font-display:swap;src:url(./fonts/fredoka-tr-600.woff2) format("woff2");unicode-range:U+011E-011F,U+0130,U+015E-015F}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:700;font-display:swap;src:url(./fonts/fredoka-latin-ext-700.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:700;font-display:swap;src:url(./fonts/fredoka-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:700;font-display:swap;src:url(./fonts/fredoka-tr-700.woff2) format("woff2");unicode-range:U+011E-011F,U+0130,U+015E-015F}
+
+:root{--bg1:#2b4f47;--bg2:#16302b;--bg3:#3b6a5f;--cream:#fbf1df;--cream2:#fff6e6;--amber:#f2b45a;--amberL:#f7c878;--amberD:#c27f2a;--wood:#6b4426;--woodL:#8a5a35;--woodD:#4a2e19;--ink:#2a1b10;--frame-dark:#3d2414;--frame-light:#7d5132;--radius:18px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg2)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;min-height:100vh;font-family:Fredoka,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;color:var(--cream);line-height:1.5}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(120% 60% at 50% 0%,var(--bg3) 0%,var(--bg1) 40%,var(--bg2) 100%)}
+body::after{content:"";position:fixed;inset:-30%;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'240'%20height%3D'180'%3E%3Cg%20fill%3D'none'%20stroke-linecap%3D'round'%3E%3Cg%20stroke%3D'%23bfe6d4'%20stroke-opacity%3D'.06'%20stroke-width%3D'1.6'%3E%3Cpath%20d%3D'M0%2020C60%204%20180%2036%20240%2020'%2F%3E%3Cpath%20d%3D'M0%20100C60%20116%20180%2084%20240%20100'%2F%3E%3Cpath%20d%3D'M0%20150C60%20136%20180%20164%20240%20150'%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D'%2307120f'%20stroke-opacity%3D'.16'%20stroke-width%3D'1.2'%3E%3Cpath%20d%3D'M0%2058C60%2044%20180%2072%20240%2058'%2F%3E%3Cpath%20d%3D'M0%20132C60%20148%20180%20116%20240%20132'%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E") 0 0/240px 180px;transform:rotate(-14deg)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--cream2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;padding:12px 18px;border-radius:12px;background:var(--cream2);color:var(--ink);font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;font-weight:700;font-size:22px;text-decoration:none;color:var(--cream2)}
+.brand img{width:40px;height:40px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:500;text-decoration:none;color:var(--cream2);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2)}
+.lang:hover{background:rgba(242,180,90,.2);border-color:var(--amber)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:16px;font-weight:600;font-size:18px;line-height:1.2;text-decoration:none;text-align:center}
+.btn svg{width:18px;height:18px;flex:none}
+.btn--amber{background:linear-gradient(var(--amberL),var(--amber));color:var(--ink);box-shadow:0 5px 0 var(--amberD)}
+.btn--wood{background:linear-gradient(var(--woodL),var(--wood));color:var(--cream);box-shadow:0 5px 0 var(--woodD)}
+.btn:hover{filter:brightness(1.06)}
+.btn:active{transform:translateY(3px);box-shadow:none}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer.foot{text-align:center;padding:28px 0 44px;font-size:14px;color:rgba(255,246,230,.8)}
+footer.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 6px}
+footer.foot a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px}
+footer.foot p{margin:4px 0 0}
+.wm{display:flex;justify-content:center;font-size:clamp(58px,16vw,108px);font-weight:700;line-height:1.1;letter-spacing:.01em;white-space:nowrap;filter:drop-shadow(0 .08em .1em rgba(0,0,0,.35))}
+.wm .ch{position:relative;display:inline-block;color:var(--frame-dark);-webkit-text-stroke:.15em var(--frame-dark);paint-order:stroke fill;-webkit-text-stroke-linejoin:round}
+.wm .ch::before,.wm .ch::after{content:attr(data-ch);position:absolute;left:0;top:0;white-space:nowrap}
+.wm .ch::before{color:var(--frame-light);-webkit-text-stroke:.1em var(--frame-light);paint-order:stroke fill;transform:translateY(-.04em)}
+.wm .ch::after{color:transparent;-webkit-text-stroke:0;transform:translateY(-.075em);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'64'%20height%3D'64'%3E%3Cg%20fill%3D'none'%20stroke%3D'%23461f08'%20stroke-opacity%3D'.13'%20stroke-width%3D'1'%20stroke-linecap%3D'round'%3E%3Cpath%20d%3D'M0%209C16%203%2048%2015%2064%209'%2F%3E%3Cpath%20d%3D'M0%2025C16%2031%2048%2019%2064%2025'%2F%3E%3Cpath%20d%3D'M0%2041C16%2035%2048%2047%2064%2041'%2F%3E%3Cpath%20d%3D'M0%2056C16%2062%2048%2050%2064%2056'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 0 0/1.3em 1.3em,linear-gradient(180deg,var(--wl) 0%,var(--wb) 55%,var(--wd) 100%);-webkit-background-clip:text;background-clip:text}
+.wm .maple{--wl:#f6dcb0;--wb:#e6c08a;--wd:#b88c55}
+.wm .cherry{--wl:#e39a6c;--wb:#c9774a;--wd:#924d2a}
+.wm .ash{--wl:#efe8d2;--wb:#d8cfb4;--wd:#a89f84}
+.wm .olive{--wl:#d6c48a;--wb:#b8a46a;--wd:#857345}
+
+.hero{text-align:center;padding:20px 0 22px}
+h1.logo{margin:0 0 14px;font-weight:700}
+.tag{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:2px;font-size:clamp(14px,3.8vw,20px);font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--cream2);opacity:.85}
+.tag::before,.tag::after{content:"";width:clamp(22px,8vw,64px);height:1px;background:currentColor;opacity:.55}
+.lead{font-size:clamp(17px,2.4vw,21px);max-width:640px;margin:0 auto 26px;opacity:.94;font-weight:400;text-wrap:balance}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:20px 16px 36px;scroll-padding:0 16px;scrollbar-color:rgba(246,220,176,.5) transparent;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.shots img{height:min(62vh,520px);width:auto;aspect-ratio:9/16;border-radius:18px;scroll-snap-align:center;flex:none;background:#1d3a33;box-shadow:0 8px 20px rgba(0,0,0,.32)}
+.shots:focus-visible{outline:3px solid var(--cream2);outline-offset:2px;border-radius:12px}
+h2{font-size:clamp(24px,4vw,34px);line-height:1.2;text-align:center;margin:40px 0 18px;font-weight:600}
+.feats{display:grid;grid-template-columns:1fr;gap:14px}
+.feat{background:var(--cream);color:var(--ink);border-radius:var(--radius);padding:18px 18px 16px;border:3px solid #e4cfa8;box-shadow:0 4px 0 rgba(0,0,0,.22)}
+.feat h3{margin:0 0 6px;font-size:19px;line-height:1.25;font-weight:600}
+.feat p{margin:0;font-size:15.5px;line-height:1.5;font-weight:400}
+@media (min-width:600px){.feats{grid-template-columns:repeat(2,1fr)}.feats .feat:last-child:nth-child(odd){grid-column:1/-1}}
+@media (min-width:960px){.feats{grid-template-columns:repeat(12,1fr)}.feats .feat{grid-column:span 4}.feats--7 .feat:nth-child(-n+4){grid-column:span 3}.feats .feat:last-child:nth-child(odd){grid-column:span 4}}
+.how{list-style:none;counter-reset:step;max-width:620px;margin:0 auto;padding:0;display:grid;gap:14px}
+.how li{counter-increment:step;display:flex;gap:14px;align-items:flex-start;font-size:17px;line-height:1.55;font-weight:400}
+.how li::before{content:counter(step);flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(var(--amberL),var(--amber));color:var(--ink);font-weight:700;box-shadow:0 3px 0 var(--amberD)}
+.langs{text-align:center;max-width:720px;margin:22px auto 0;opacity:.88;font-weight:400}
+.nw{white-space:nowrap}
+.final{padding:34px 0 8px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="./" aria-label="Burlwood Mahjong home page"><img src="./img/icon-192.png" alt="" width="40" height="40">Burlwood</a>
+  <nav aria-label="Language"><a class="lang" href="./tr/" hreflang="tr" lang="tr">Türkçe</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+  <h1 class="logo" aria-label="Burlwood Mahjong Solitaire"><span class="wm"><span class="ch maple" data-ch="B">B</span><span class="ch cherry" data-ch="u">u</span><span class="ch ash" data-ch="r">r</span><span class="ch olive" data-ch="l">l</span><span class="ch maple" data-ch="w">w</span><span class="ch cherry" data-ch="o">o</span><span class="ch ash" data-ch="o">o</span><span class="ch olive" data-ch="d">d</span></span><span class="tag" lang="en">Mahjong Solitaire</span></h1>
+  <p class="lead">A calm mahjong solitaire made of warm, polished wood. No ads, no tracking, and 1,000 levels you can play offline.</p>
+  <div class="cta">
+    <a class="btn btn--amber" href="./play/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg><span>Play in your browser</span></a>
+  </div>
+</section>
+<section class="shots" role="region" aria-label="Screenshots" tabindex="0">
+  <img src="./img/en/01-home.webp" alt="Screenshot 1: Calm mahjong solitaire. Fully offline, no ads, no accounts" width="540" height="960" fetchpriority="high">
+  <img src="./img/en/02-classic.webp" alt="Screenshot 2: Match pairs, clear the board. Large tiles, easy on the eyes" width="540" height="960" loading="eager" decoding="async">
+  <img src="./img/en/03-big-layout.webp" alt="Screenshot 3: 28 layouts, from tiny to grand. A 16-tile seedling up to a 144-tile turtle" width="540" height="960" loading="eager" decoding="async">
+  <img src="./img/en/04-hint.webp" alt="Screenshot 4: Stuck? Ask for a hint. Three hints and three shuffles every level" width="540" height="960" loading="lazy" decoding="async">
+  <img src="./img/en/05-select.webp" alt="Screenshot 5: Tap a tile, then its match. Blocked tiles dim so open ones stand out" width="540" height="960" loading="lazy" decoding="async">
+  <img src="./img/en/06-map.webp" alt="Screenshot 6: 1,000 levels on a winding trail. A gentle breather level every tenth level" width="540" height="960" loading="lazy" decoding="async">
+  <img src="./img/en/07-settings.webp" alt="Screenshot 7: Play your way. 12 languages, numbers on tiles, less motion" width="540" height="960" loading="lazy" decoding="async">
+  <img src="./img/en/08-win.webp" alt="Screenshot 8: Three stars, no countdown. Clear a level without hints or shuffles" width="540" height="960" loading="lazy" decoding="async">
+</section>
+<h2>What makes it different</h2>
+<section class="feats feats--7">
+  <div class="feat"><h3>No ads, no tracking</h3><p>Nothing interrupts the game and nothing is sent to us or anyone else. It works fully offline.</p></div>
+  <div class="feat"><h3>1,000 levels</h3><p>A gentle climb from tiny 16-tile boards to full 144-tile layouts, with an easier breather level every tenth level.</p></div>
+  <div class="feat"><h3>28 original layouts</h3><p>From a seedling and an acorn to a turtle, a pagoda and a citadel, each one sized to fit a portrait screen.</p></div>
+  <div class="feat"><h3>Every deal can be solved</h3><p>Boards are built by playing the game backwards, so a solution always exists when a level starts.</p></div>
+  <div class="feat"><h3>Hint, Shuffle and Undo</h3><p>Three hints and three shuffles per level. Undo is unlimited and never costs a star.</p></div>
+  <div class="feat"><h3>Stars without a countdown</h3><p>Clear a level without hints or shuffles for three stars. There is no countdown and no time limit.</p></div>
+  <div class="feat"><h3>Easy on the eyes</h3><p>Large wooden tiles, numbers in the corner, dimmed blocked tiles and a reduce-motion option.</p></div>
+</section>
+<h2>How to play</h2>
+<ol class="how" role="list">
+  <li>Find two matching tiles that are open: nothing on top, and the left or right side clear.</li>
+  <li>Tap one, then tap its match. Any flower matches any flower, any season matches any season.</li>
+  <li>Clear the whole board. Stuck? Use Hint, Shuffle or Undo.</li>
+</ol>
+<p class="langs">Available in 12 languages: <span class="nw">English</span>, <span class="nw">Türkçe</span>, <span class="nw">Deutsch</span>, <span class="nw">Español</span>, <span class="nw">Français</span>, <span class="nw">Bahasa Indonesia</span>, <span class="nw">Italiano</span>, <span class="nw">日本語</span>, <span class="nw">한국어</span>, <span class="nw">Português (Brasil)</span>, <span class="nw">Русский</span>, <span class="nw">简体中文</span>.</p>
+<section class="final cta">
+  <a class="btn btn--amber" href="./play/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg><span>Play in your browser</span></a>
+</section>
+</main>
+<footer class="foot">
+  <nav><a href="./privacy/">Privacy policy</a></nav>
+  <p>© 2026 Burlwood Mahjong</p>
+</footer>
+</div>
+</body>
+</html>
